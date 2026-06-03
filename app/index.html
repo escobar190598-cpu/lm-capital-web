@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#071018" />
+  <title>LM App (v0.2)</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <main class="shell">
+    <header class="top">
+      <div class="brand">LM</div>
+      <div class="meta">
+        <span class="tag">v0.2</span>
+        <span class="dot"></span>
+        <span id="status">online</span>
+      </div>
+    </header>
+
+    <section class="chat" aria-label="Chat">
+      <div id="feed" class="feed"></div>
+
+      <div class="composer">
+        <button id="mic" class="btn-icon" title="Voz (beta)" aria-label="Voz">
+          ●
+        </button>
+        <input id="input" class="input" placeholder="Di o escribe: 'crear mi identidad'..." autocomplete="off" />
+        <button id="send" class="btn-icon" title="Enviar" aria-label="Enviar">↵</button>
+      </div>
+
+      <div class="hint">Sin menús. Sin formularios. Solo intención → acción.</div>
+    </section>
+  </main>
+
+  <script type="module" src="./app.js?v=0.2.3" defer></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "LM App",
+  "short_name": "LM",
+  "start_url": "/app/?v=0.2.2",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#050a0f",
+  "theme_color": "#071018",
+  "icons": [],
+  "description": "LM App v0.2.2 (local vault demo)",
+  "id": "/app/?v=0.2.2"
+}

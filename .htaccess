@@ -1,0 +1,4 @@
+# LM Capital: redirects for removed duplicate pages
+Redirect 301 /catalog.html /token-catalog.html
+Redirect 301 /truth.html /truth-layer.html
+Redirect 301 /globe.html /map.html
